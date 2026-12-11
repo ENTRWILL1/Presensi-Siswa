@@ -99,6 +99,13 @@ include __DIR__ . '/../layouts/navbar.php';
 <?php endif; ?>
 
 <section class="panel">
+    <div class="panel-heading panel-heading--compact">
+        <div>
+            <h2>Daftar kehadiran</h2>
+            <p class="muted">Cari catatan berdasarkan siswa, tanggal, atau kelas.</p>
+        </div>
+        <span class="table-counter"><?= count($daftarPresensi) ?> catatan</span>
+    </div>
     <form method="get" class="filter-form">
         <input type="search" name="q" value="<?= e($kataKunci) ?>" placeholder="Cari nama siswa atau NISN...">
         <input type="date" name="tanggal" value="<?= e($tanggalDipilih) ?>">

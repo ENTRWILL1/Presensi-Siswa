@@ -33,6 +33,13 @@ include __DIR__ . '/../layouts/navbar.php';
 </section>
 
 <section class="panel">
+    <div class="panel-heading panel-heading--compact">
+        <div>
+            <h2>Daftar kelas</h2>
+            <p class="muted">Kelas dan jumlah siswa yang terdaftar.</p>
+        </div>
+        <span class="table-counter"><?= count($daftarKelas) ?> kelas</span>
+    </div>
     <div class="table-wrap">
         <table>
             <thead>

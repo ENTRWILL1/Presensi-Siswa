@@ -51,6 +51,13 @@ include __DIR__ . '/../layouts/navbar.php';
 </section>
 
 <section class="panel">
+    <div class="panel-heading panel-heading--compact">
+        <div>
+            <h2>Daftar siswa</h2>
+            <p class="muted">Informasi siswa yang tersimpan di sistem.</p>
+        </div>
+        <span class="table-counter"><?= count($daftarSiswa) ?> data</span>
+    </div>
     <form method="get" class="filter-form">
         <input
             type="search"

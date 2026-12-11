@@ -24,6 +24,7 @@ Aplikasi web ini dibuat menggunakan PHP Native, PDO, dan MariaDB untuk membantu 
 ## Daftar Isi
 
 - [Tentang Aplikasi](#tentang-aplikasi)
+- [Pembaruan Antarmuka](#pembaruan-antarmuka)
 - [Fitur Aplikasi](#fitur-aplikasi)
 - [Teknologi](#teknologi)
 - [Persyaratan](#persyaratan)
@@ -41,6 +42,12 @@ Aplikasi web ini dibuat menggunakan PHP Native, PDO, dan MariaDB untuk membantu 
 **Sistem Presensi Siswa** adalah aplikasi berbasis web yang membantu administrator mengelola informasi kelas dan siswa serta mencatat kehadiran siswa. Pencatatan presensi dilakukan melalui halaman **Simulasi Tap Kartu** dengan memasukkan NISN siswa. Jika NISN terdaftar, aplikasi menyimpan catatan presensi dan MariaDB mengisi tanggal serta waktu secara otomatis.
 
 Aplikasi ini menggunakan satu jenis akun, yaitu **Administrator**. Administrator dapat masuk ke aplikasi untuk mengelola data kelas, data siswa, dan catatan presensi.
+
+## Pembaruan Antarmuka
+
+Antarmuka aplikasi diperbarui dengan mempertahankan identitas warna hijau dan alur kerja yang sudah ada. Pembaruan mencakup navigasi sidebar yang lebih teratur, menu drawer untuk layar ponsel, halaman login, kartu ringkasan dashboard, tabel, filter, dan formulir.
+
+Pembaruan ini berfokus pada HTML, CSS, dan navigasi tampilan. Query database, validasi, autentikasi, session, serta proses CRUD tetap menggunakan alur aplikasi sebelumnya.
 
 ## Fitur Aplikasi
 
@@ -137,7 +144,7 @@ Konfigurasi bawaan untuk Laragon:
 - **Database:** `presensi_siswa`
 - **Username:** `root`
 - **Password:** kosong
-- **BASE_URL:** `/UUK`
+- **BASE_URL:** ditentukan otomatis berdasarkan lokasi folder project di document root.
 
 Sesuaikan konfigurasi tersebut apabila username, password, host MariaDB, atau nama folder project berbeda.
 
@@ -357,6 +364,8 @@ Berikut hasil pengujian berdasarkan delapan skenario yang telah dijalankan pada 
 ## Tangkapan Layar Halaman
 
 Berikut tangkapan layar halaman utama Sistem Presensi Siswa.
+
+> **Catatan:** gambar di folder `docs/screenshots` merupakan dokumentasi dari pengujian sebelum pembaruan antarmuka. Ambil ulang tangkapan layar setelah menjalankan versi terbaru agar dokumentasi visual sesuai dengan tampilan aplikasi saat ini.
 
 ### 1. Halaman Login
 

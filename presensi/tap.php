@@ -51,7 +51,16 @@ include __DIR__ . '/../layouts/navbar.php';
     </div>
 </section>
 
-<section class="panel form-panel">
+<section class="panel form-panel tap-panel">
+    <div class="tap-intro">
+        <span class="tap-symbol" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7.5 9h3M7.5 13h5M16 9v6M18.5 11v2"/></svg>
+        </span>
+        <div>
+            <h2>Catat kehadiran siswa</h2>
+            <p>Masukkan NISN terdaftar untuk membuat catatan presensi.</p>
+        </div>
+    </div>
     <form method="post" class="form-grid" novalidate>
         <input type="hidden" name="csrf_token" value="<?= e(csrf_token()) ?>">
 

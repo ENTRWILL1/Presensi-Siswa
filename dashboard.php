@@ -47,17 +47,32 @@ include __DIR__ . '/layouts/navbar.php';
 
 <section class="stats-grid" aria-label="Ringkasan data">
     <article class="stat-card">
-        <span>Total Siswa</span>
+        <div class="stat-topline">
+            <span class="stat-label">Total Siswa</span>
+            <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20"/><circle cx="10" cy="7.5" r="3.5"/><path d="M17 11a3.5 3.5 0 0 0 0-7M20 20v-1.5a3.5 3.5 0 0 0-2.5-3.35"/></svg>
+            </span>
+        </div>
         <strong><?= e($jumlahSiswa) ?></strong>
         <small>Siswa terdaftar</small>
     </article>
     <article class="stat-card">
-        <span>Total Kelas</span>
+        <div class="stat-topline">
+            <span class="stat-label">Total Kelas</span>
+            <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M6.5 11v5.25c0 .8 2.46 2.75 5.5 2.75s5.5-1.95 5.5-2.75V11M21 9v6"/></svg>
+            </span>
+        </div>
         <strong><?= e($jumlahKelas) ?></strong>
         <small>Kelas tersedia</small>
     </article>
     <article class="stat-card">
-        <span>Presensi Hari Ini</span>
+        <div class="stat-topline">
+            <span class="stat-label">Presensi Hari Ini</span>
+            <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M7 3.75h7l4 4v12.5a.75.75 0 0 1-.75.75h-10.5a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.75Z"/><path d="M14 4v4h4M8 13l2.2 2.2L16 9.5"/></svg>
+            </span>
+        </div>
         <strong><?= e($jumlahPresensiHariIni) ?></strong>
         <small>Catatan presensi hari ini</small>
     </article>

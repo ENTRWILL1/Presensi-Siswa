@@ -44,54 +44,70 @@ $pesanFlash = get_flash();
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Login | Sistem Presensi Siswa</title>
-    <link rel="stylesheet" href="<?= e(BASE_URL) ?>/assets/css/style.css">
+    <link rel="stylesheet" href="<?= e(BASE_URL) ?>/assets/css/style.css?v=<?= (int) filemtime(__DIR__ . '/assets/css/style.css') ?>">
 </head>
 <body class="auth-page">
-    <main class="auth-card">
-        <div class="brand-mark auth-brand">PS</div>
-        <p class="eyebrow">SISTEM PRESENSI SISWA</p>
-        <h1>Login Administrator</h1>
-        <p class="muted">Masukkan username dan password untuk melanjutkan.</p>
-
-        <?php if ($pesanFlash !== null): ?>
-            <div class="alert <?= e($pesanFlash['jenis']) ?>" role="status">
-                <?= e($pesanFlash['pesan']) ?>
+    <main class="auth-layout">
+        <section class="auth-intro" aria-label="Informasi aplikasi">
+            <div class="brand-mark" aria-hidden="true">PS</div>
+            <div class="auth-intro-copy">
+                <p class="eyebrow">PRESENSI SISWA</p>
+                <h2>Pencatatan kehadiran, lebih tertata.</h2>
+                <p>Kelola data siswa, kelas, dan catatan presensi melalui satu halaman administrasi.</p>
             </div>
-        <?php endif; ?>
+            <small class="auth-intro-foot">Sistem Administrasi Sekolah</small>
+        </section>
 
-        <?php if (isset($kesalahan['login'])): ?>
-            <div class="alert error" role="alert">
-                <?= e($kesalahan['login']) ?>
-            </div>
-        <?php endif; ?>
+        <section class="auth-card" aria-labelledby="login-title">
+            <p class="eyebrow">AREA ADMINISTRATOR</p>
+            <h1 id="login-title">Selamat datang</h1>
+            <p class="muted">Masuk menggunakan akun administrator untuk melanjutkan.</p>
 
-        <form method="post" class="auth-form">
-            <input type="hidden" name="csrf_token" value="<?= e(csrf_token()) ?>">
+            <?php if ($pesanFlash !== null): ?>
+                <div class="alert <?= e($pesanFlash['jenis']) ?>" role="status">
+                    <span class="alert-mark" aria-hidden="true"></span>
+                    <span><?= e($pesanFlash['pesan']) ?></span>
+                </div>
+            <?php endif; ?>
 
-            <label>
-                Username
-                <input
-                    type="text"
-                    name="username"
-                    value="<?= e($username) ?>"
-                    maxlength="50"
-                    autocomplete="username"
-                    required
-                >
-            </label>
+            <?php if (isset($kesalahan['login'])): ?>
+                <div class="alert error" role="alert">
+                    <span class="alert-mark" aria-hidden="true"></span>
+                    <span><?= e($kesalahan['login']) ?></span>
+                </div>
+            <?php endif; ?>
 
-            <label>
-                Password
-                <input
-                    type="password"
-                    name="password"
-                    autocomplete="current-password"
-                    required
-                >
-            </label>
+            <form method="post" class="auth-form">
+                <input type="hidden" name="csrf_token" value="<?= e(csrf_token()) ?>">
 
-            <button type="submit" class="button primary full">Login</button>
-        </form>
+                <label>
+                    Username
+                    <input
+                        type="text"
+                        name="username"
+                        value="<?= e($username) ?>"
+                        maxlength="50"
+                        autocomplete="username"
+                        placeholder="Masukkan username"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Password
+                    <input
+                        type="password"
+                        name="password"
+                        autocomplete="current-password"
+                        placeholder="Masukkan password"
+                        required
+                    >
+                </label>
+
+                <button type="submit" class="button primary full">Masuk ke aplikasi</button>
+            </form>
+            <p class="auth-note">Akses ini khusus untuk administrator.</p>
+        </section>
     </main>
 </body>
 </html>

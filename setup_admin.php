@@ -60,7 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Buat Administrator | Sistem Presensi Siswa</title>
-    <link rel="stylesheet" href="<?= e(BASE_URL) ?>/assets/css/style.css">
+    <link rel="stylesheet" href="<?= e(BASE_URL) ?>/assets/css/style.css?v=<?= (int) filemtime(__DIR__ . '/assets/css/style.css') ?>">
 </head>
 <body class="auth-page">
     <main class="auth-card">
